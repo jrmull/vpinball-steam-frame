@@ -1,6 +1,6 @@
 name: vpinball
 on:
-  push:
+  # push: (disabled on throwaway test-combined branch; use steam-frame-test.yml)
   # pull_request:
   workflow_dispatch:
     inputs:
